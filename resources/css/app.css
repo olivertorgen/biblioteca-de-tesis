@@ -1,0 +1,78 @@
+/* Importa la fuente Montserrat desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body {
+    background-color: #6C5441; /* Color de fondo */
+    color: #4C3C2C;
+    font-family: 'Montserrat', sans-serif; /* Usamos Montserrat como la fuente principal */
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    /* La ruta a la imagen es relativa desde el archivo CSS */
+    background-image: url('../images/bookshelf.jpg'); 
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.header h1 {
+    font-family: 'Dancing Script', cursive; /* Fuente del título "Espacio para tesistas" */
+    font-size: 3em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.form-container {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 2em;
+    margin: 2em auto;
+    max-width: 600px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5em;
+}
+
+.form-group label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0.5em;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="file"] {
+    width: 100%;
+    padding: 0.8em;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    font-family: 'Montserrat', sans-serif; /* También la aplicamos a los inputs */
+}
+
+.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 1em;
+    border: 2px solid #4C3C2C;
+    border-radius: 20px;
+    background-color: #fff;
+    color: #4C3C2C;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: 'Montserrat', sans-serif; /* Y a los botones */
+}
+
+.btn-submit:hover {
+    background-color: #f0f0f0;
+}
